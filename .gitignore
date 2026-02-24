@@ -1,0 +1,16 @@
+# dependencies
+/node_modules
+/package-lock.json
+/dist
+/tmp
+/out-tsc
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
